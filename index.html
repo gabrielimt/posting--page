@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Dev Daily</title>
+    </head>
+<body>
+
+    <header>
+        <h1>My Dev Daily ☕</h1>
+        <p>Compartilhe seu código com o mundo.</p>
+    </header>
+
+    <main>
+        <section class="container-form">
+            <form id="form-post">
+                <div class="input-group">
+                    <label for="titulo-post">Assunto do dia:</label>
+                    <input type="text" id="titulo-post" placeholder="Ex: Fetch API" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="conteudo-post">O que você aprendeu?</label>
+                    <textarea id="conteudo-post" rows="4" placeholder="Escreva seu resumo aqui..."></textarea>
+                </div>
+
+                <button type="submit" id="btn-submit">Publicar Post</button>
+            </form>
+        </section>
+
+        <hr> <section class="container-feed">
+            <h2>Feed Recente</h2>
+            
+            <article class="post-card">
+                <h3 id="renderizador-titulo"></h3>
+                
+                <p id="renderizador-conteudo"></p>
+            </article>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
